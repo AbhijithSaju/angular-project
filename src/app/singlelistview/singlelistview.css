@@ -1,0 +1,34 @@
+:host {
+	display: block;
+}
+
+.card-container {
+	display: flex;
+	justify-content: center;
+	align-items: flex-start;
+	width: 100%;
+	padding: 12px;
+	margin: 0;
+}
+
+.card-container .card {
+	max-width: 420px;
+	width: 100%;
+	margin: 8px auto;
+	padding: 16px;
+	border-radius: 12px;
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+	background-color: #fff;
+}
+
+.product-img {
+	display: block;
+	margin: 0 auto 12px auto;
+	height: 200px;
+	width: 200px;
+	object-fit: contain;
+}
+
+.card-title { text-align: center; margin: 6px 0; }
+.card-text { text-align: center; margin: 4px 0; }
+
